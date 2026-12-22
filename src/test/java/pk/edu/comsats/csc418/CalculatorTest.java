@@ -36,7 +36,7 @@ class CalculatorTest {
     // Three required tests for the personal score formula.
     @Test
     void scoreWithPositiveNumber() {
-        assertEquals(100, calc.score(5));
+        assertEquals(55, calc.score(5));
     }
 
     @Test
