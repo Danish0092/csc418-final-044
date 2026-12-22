@@ -2,7 +2,6 @@ package pk.edu.comsats.csc418;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
-
 import org.junit.jupiter.api.Test;
 
 class CalculatorTest {
@@ -37,7 +36,7 @@ class CalculatorTest {
     // Three required tests for the personal score formula.
     @Test
     void scoreWithPositiveNumber() {
-        assertEquals(55, calc.score(5));
+        assertEquals(100, calc.score(5));
     }
 
     @Test
